@@ -13,7 +13,7 @@ builder.Services.AddCors(options =>
         builder =>
         {
             builder
-                .WithOrigins("http://localhost:5173")// theReact app URL
+                .WithOrigins("http://localhost:5173")// the React app URL
                 .AllowAnyMethod()
                 .AllowAnyHeader();
         });
