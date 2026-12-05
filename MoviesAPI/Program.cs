@@ -6,7 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 
 builder.Services.AddControllers();
-// CORS for react app
+// using CORS for react app
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("ReactApp",
@@ -33,7 +33,7 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-// CORS for react app
+// using CORS for react app
 app.UseCors("ReactApp");
 
 app.UseAuthorization();
